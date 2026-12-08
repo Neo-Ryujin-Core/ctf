@@ -2,7 +2,10 @@
 
 My solutions to smart contract exploitation challenges from SCH CTF Arena, based on the classic Ethernaut wargame, written using Solidity and Foundry.
 
-**Achievement:** Elite Auditor | #3 Leaderboard
+**Achievement:** Elite Auditor | #1 Leaderboard
+
+<!-- ## Leaderboard -->
+![Leaderboard](image/Screenshot%202026-12-08%20235440.png)
 
 ## Challenge Index
 
