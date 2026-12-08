@@ -32,6 +32,8 @@ My solutions to smart contract exploitation challenges from SCH CTF Arena, based
 24. [Dex Two](https://smartcontractshacking.com/tools/web3-ctf-challenges/ethernaut-dex-two) - [View Solution](./solutions.sol#L819)
 25. [Puzzle Wallet](https://smartcontractshacking.com/tools/web3-ctf-challenges/ethernaut-puzzle-wallet) - [View Solution](./solutions.sol#L863)
 26. [Motorbike](https://smartcontractshacking.com/tools/web3-ctf-challenges/ethernaut-motorbike) - [View Solution](./solutions.sol#L910)
+27. [Double Entry Point](https://smartcontractshacking.com/tools/web3-ctf-challenges/ethernaut-double-entry-point) - [View Solution](./solutions.sol#L949)
+28. [Good Samaritan](https://smartcontractshacking.com/tools/web3-ctf-challenges/ethernaut-good-samaritan) - [View Solution](./solutions.sol#L995)
 
 ## Solutions
 
